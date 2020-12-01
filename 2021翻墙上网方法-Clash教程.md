@@ -8,10 +8,18 @@ _备用下载：_
 
 地址1：[https://lz1473.lanzoui.com/iTvHYgi3lqj](https://lz1473.lanzoui.com/iTvHYgi3lqj)密码:oleou
 
-# windows客户端clash配置教程 
 
-视频教程 [https://cdn.jsdelivr.net/gh/lz1473/test/video/clashforwindows-3.mp4](https://cdn.jsdelivr.net/gh/lz1473/test/video/clashforwindows-3.mp4)
+**clash安卓下载地址**
 
+[https://github.com/Kr328/ClashForAndroid/releases](https://github.com/Kr328/ClashForAndroid/releases)
+
+点击 Assets → 下载 app-armeabi-v7a-release.apk（若不成功可尝试其他版本）
+
+# 客户端clash配置教程 
+
+Clash for windowns视频教程 [https://cdn.jsdelivr.net/gh/lz1473/test/video/clashforwindows-3.mp4](https://cdn.jsdelivr.net/gh/lz1473/test/video/clashforwindows-3.mp4)
+
+Clash for Android视频教程 [https://cdn.jsdelivr.net/gh/lz1473/test/video/%E5%AE%89%E5%8D%93.mp4](https://cdn.jsdelivr.net/gh/lz1473/test/video/%E5%AE%89%E5%8D%93.mp4)
 
 # 获取订阅链接
 
