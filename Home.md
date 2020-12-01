@@ -1,6 +1,6 @@
-# 2021翻墙上网方法 v2rayN教程
+# [2021翻墙上网方法 v2rayN教程](https://github.com/freelfte/freelfte.github.io/wiki/2021%E7%BF%BB%E5%A2%99%E4%B8%8A%E7%BD%91%E6%96%B9%E6%B3%95---v2rayN%E6%95%99%E7%A8%8B)
 
-# 2021翻墙上网方法 Clash教程
+# [2021翻墙上网方法 Clash教程](https://github.com/freelfte/freelfte.github.io/wiki/2021%E7%BF%BB%E5%A2%99%E4%B8%8A%E7%BD%91%E6%96%B9%E6%B3%95-Clash%E6%95%99%E7%A8%8B)
 
 
 
