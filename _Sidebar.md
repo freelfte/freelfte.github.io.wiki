@@ -1,6 +1,6 @@
 ### 加速服务器购买
 
-http://free.ms.nbqyep.com （推荐使用chrome打开，不要使用腾讯系或者支付宝系）
+https://moo.pet/0jt8c （推荐使用chrome打开，不要使用腾讯系或者支付宝系）
 
 稳定运行4年，解锁Netflix、TVB、动画疯等流媒体，自有台湾机房高速接入 
 
