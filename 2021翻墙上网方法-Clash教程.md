@@ -23,7 +23,7 @@ Clash for Android视频教程 [https://cdn.jsdelivr.net/gh/lz1473/test/video/%E5
 
 # 获取订阅链接
 
-浏览器打开[http://free.ms.nbqyep.com](http://free.ms.nbqyep.com) (推荐使用chrome打开，不要使用腾讯系或者支付宝系)、  注册账号、 购买需要的套餐（最低33元/半年）
+浏览器打开[https://moo.pet/0jt8c](https://moo.pet/0jt8c) (推荐使用chrome打开，不要使用腾讯系或者支付宝系)、  注册账号、 购买需要的套餐（最低33元/半年）
 
 订阅地址路径：用户中心，产品服务，点击套餐名称，复制最新clash订阅。
 
